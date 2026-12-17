@@ -27,7 +27,7 @@
     "typescript": "^5.7.2"
   },
   "dependencies": {
-    "@apollo/server": "^5.5.1",
+    "@apollo/server": "^6.0.0",
     "@apollo/subgraph": "^2.14.4",
     "dataloader": "^2.2.3",
     "graphql": "^16.14.2"
